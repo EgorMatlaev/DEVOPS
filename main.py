@@ -1,5 +1,7 @@
 # main.py
 def greet(name):
+    if not name:
+        name = "Anonymous"
     print(f"Hello, {name}!")
 
 def main():
